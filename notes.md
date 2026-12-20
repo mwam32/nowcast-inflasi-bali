@@ -231,4 +231,9 @@ inflasi mtm, bukan hanya yoy, karena yoy membawa efek basis.
 - BRS BPS Bali Maret 2024 (awal IHK 2022=100): https://bali.bps.go.id/id/pressrelease/2024/04/01/717856/perkembangan-indeks-harga-konsumen-provinsi-bali-maret-2024.html
 - Bali Post, November 2026: https://www.balipost.com/news/2026/12/01/601539/Pertama-dalam-3-Tahun,Bali...html
 
+## Keputusan target
+Target: inflasi bulanan (mtm) Kota Denpasar, Januari 2018 – November 2026.
+Alasan: data Provinsi Bali (4 kota, IHK 2022=100) baru tersedia sejak 2024;
+Denpasar tersedia sepanjang periode dan berbobot terbesar dalam IHK Bali.
+Angka mtm disambung dari tiga tahun dasar (2012, 2018, 2022 = 100).
 ---
