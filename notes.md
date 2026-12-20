@@ -236,4 +236,8 @@ Target: inflasi bulanan (mtm) Kota Denpasar, Januari 2018 – November 2026.
 Alasan: data Provinsi Bali (4 kota, IHK 2022=100) baru tersedia sejak 2024;
 Denpasar tersedia sepanjang periode dan berbobot terbesar dalam IHK Bali.
 Angka mtm disambung dari tiga tahun dasar (2012, 2018, 2022 = 100).
+
+## Validasi
+Data inflasi Denpasar (107 bulan) disalin manual dari tabel BPS, lalu divalidasi
+silang dengan BPS WebAPI (var 314 dan 402): 0 selisih.
 ---
