@@ -1,6 +1,6 @@
 # Catatan Latar Belakang: Inflasi Bali dan Kebijakan BI
 
-Bahan bagian Pendahuluan laporan dan latihan materi kebanksentralan.
+Bahan bagian Pendahuluan laporan.
 Ditulis: 20 Desember 2026. Angka diverifikasi dengan sumber resmi BI/BPS bila tersedia;
 rincian komoditas berasal dari media yang mengutip BPS Bali atau BI Bali.
 
@@ -34,7 +34,7 @@ global, dan sebagai langkah *pre-emptive* agar inflasi 2027 tetap dalam sasaran 
 5. Efeknya tidak langsung: kajian BI memperkirakan dampak kebijakan moneter terhadap
    inflasi butuh sekitar 4–6 triwulan. Karena itu langkah Desember 2026 menyasar inflasi 2027.
 
-**Kata kunci tes kebanksentralan:** stabilitas nilai tukar, *pre-emptive*, *forward-looking*,
+**Kata kunci:** stabilitas nilai tukar, *pre-emptive*, *forward-looking*,
 transmisi kebijakan moneter, *imported inflation*, *time lag*.
 
 **Kaitan dengan project:** tekanan rupiah memengaruhi inflasi lewat harga barang impor.
@@ -181,7 +181,7 @@ Komunikasi efektif.
 | Penguatan produksi | Kelompok tani cabai binaan BI di Baturiti, Tabanan; penanaman cabai di Subak Lepud, Mengwi, Badung |
 | Monitoring stok dan harga | Neraca pangan dan pemantauan harga rutin |
 
-**Catatan jujur:** deflasi November 2026 terjadi seiring turunnya harga cabai dan daging ayam
+**Catatan:** deflasi November 2026 terjadi seiring turunnya harga cabai dan daging ayam
 karena pasokan membaik. Penurunan itu tidak bisa diklaim seluruhnya sebagai hasil kerja TPID,
 karena faktor musim panen juga berperan.
 
