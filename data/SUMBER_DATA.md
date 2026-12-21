@@ -18,14 +18,7 @@ kecuali file `*_rapi.xlsx` yang disalin manual dari file mentah (lihat catatan).
 | bps_wisman_2018.xlsx s.d. 2026.xlsx | BPS Provinsi Bali, tabel "Jumlah Wisatawan Mancanegara Bulanan ke Bali Menurut Pintu Masuk": https://bali.bps.go.id/en/statistics-table/2/MTA2IzI=/number-of-monthly-foreign-visitor-to-bali-by-gate.html | 20-12-2026 | Diambil baris total. |
 | wisman_bali_rapi.xlsx | Disalin manual dari file bps_wisman_*.xlsx | 20-12-2026 | Kolom: tahun, bulan, wisman. Periode 2020–2021 hampir nol karena pandemi. |
 
-## Harga pangan
+## Harga pangan dan Kalender hari raya
 
-| File | Sumber | Tanggal unduh | Catatan |
-| --- | --- | --- | --- |
-| pihps_bali_2018.xlsx s.d. 2026.xlsx | PIHPS Bank Indonesia: https://www.bi.go.id/hargapangan | [tanggal] | [pasar tradisional, Provinsi Bali, bulanan/harian] |
-
-## Kalender hari raya
-
-| File | Sumber | Tanggal unduh | Catatan |
-| --- | --- | --- | --- |
-| kalender_hari_raya.xlsx | Diketik manual dari kalender Bali dan SKB libur nasional | [tanggal] | 1 = ada hari raya di bulan itu, 0 = tidak |
+| pihps_harian_2018.xlsx s.d. 2026.xlsx | PIHPS Bank Indonesia, Laporan Harian: https://www.bi.go.id/hargapangan | 21-12-2026 | Provinsi Bali, semua kabupaten/kota, semua pasar. Rata-rata bulanan dihitung dari harga harian; hari libur diabaikan. Dipakai sub-komoditas (Beras Kualitas Medium I, dll.) karena baris induk Beras berubah isi mulai 2025. |
+| kalender_hari_raya.xlsx | Dibuat dari kalender Bali dan daftar libur nasional | 21-12-2026 | 1 = ada hari raya di bulan itu, 0 = tidak. Galungan berulang tiap 210 hari. |
