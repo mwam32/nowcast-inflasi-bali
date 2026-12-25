@@ -1,5 +1,7 @@
 # Nowcasting Inflasi Bulanan Bali dengan Harga Pangan Harian
 
+![Tes data](https://github.com/mwam32/nowcast-inflasi-bali/actions/workflows/tes.yml/badge.svg)
+
 ![Nowcast vs inflasi aktual](reports/figures/04_nowcast_vs_aktual.png)
 
 ## Pertanyaan
