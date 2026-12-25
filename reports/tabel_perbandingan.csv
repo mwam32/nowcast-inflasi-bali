@@ -1,0 +1,7 @@
+,MAE,RMSE,lebih_baik_dari_rata2_%
+Ridge,0.267,0.354,19.04
+SARIMAX,0.3,0.433,9.004
+LightGBM,0.31,0.41,6.259
+Rata-rata 12 bulan,0.33,0.426,0.0
+Naive,0.417,0.555,-26.159
+Seasonal naive,0.434,0.54,-31.292

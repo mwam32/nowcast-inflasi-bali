@@ -1,5 +1,7 @@
 # Nowcasting Inflasi Bulanan Bali dengan Harga Pangan Harian
 
+![Nowcast vs inflasi aktual](reports/figures/04_nowcast_vs_aktual.png)
+
 ## Pertanyaan
 Seberapa akurat harga pangan harian (PIHPS Bank Indonesia) dan data pariwisata
 dapat menebak inflasi bulanan Provinsi Bali sebelum BPS merilisnya,
@@ -13,3 +15,11 @@ Baseline (periode uji Jan 2022 – Nov 2026, 59 bulan, rolling-origin):
 - Rata-rata 12 bulan terakhir: MAE 0,330 poin persen (baseline terkuat)
 - Naive ("sama dengan bulan lalu"): MAE 0,417
 - Seasonal naive ("sama dengan bulan yang sama tahun lalu"): MAE 0,434
+
+Model (periode uji yang sama):
+- **Ridge: MAE 0,267 poin persen, sekitar 19% lebih kecil dari baseline terkuat**,
+  dan menang di kelima tahun uji (2022–2026)
+- SARIMAX: MAE 0,300 | LightGBM: MAE 0,310
+
+Kesalahan terbesar terjadi pada Januari dan Maret 2025, saat inflasi digerakkan
+perubahan tarif listrik (administered prices) yang tidak tercakup data harga pangan.
