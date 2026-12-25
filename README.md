@@ -1,5 +1,7 @@
 # Nowcasting Inflasi Bulanan Bali dengan Harga Pangan Harian
 
+Dengan harga pangan harian sampai pertengahan bulan, inflasi bulanan Kota Denpasar dapat ditebak sekitar dua minggu sebelum rilis BPS, dengan kesalahan 21% lebih kecil dari baseline.
+
 ![Tes data](https://github.com/mwam32/nowcast-inflasi-bali/actions/workflows/tes.yml/badge.svg)
 
 ![Nowcast vs inflasi aktual](reports/figures/04_nowcast_vs_aktual.png)
@@ -29,3 +31,6 @@ perubahan tarif listrik (administered prices) yang tidak tercakup data harga pan
 Uji ketahanan: Ridge lebih baik dari baseline di keenam skenario. Harga pangan saja
 sudah memberi perbaikan ~21%; hari raya, wisman, dan inflasi bulan lalu tidak menambah
 akurasi. Keunggulan turun ke ~6% bila masa COVID dibuang dari data latih.
+
+Nowcast awal bulan: dengan harga pangan sampai tanggal 15, Ridge 21% lebih akurat dari
+baseline (MAE 0,260 vs 0,330), sekitar dua minggu sebelum rilis BPS.
