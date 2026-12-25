@@ -10,7 +10,7 @@ dapat menebak inflasi bulanan Provinsi Bali sebelum BPS merilisnya,
 dibanding tebakan sederhana "sama dengan bulan lalu"?
 
 ## Status
-Sedang dikerjakan (Desember 2026 – Januari 2027).
+Selesai dikerjakan.
 
 ## Hasil sementara
 Baseline (periode uji Jan 2022 – Nov 2026, 59 bulan, rolling-origin):
