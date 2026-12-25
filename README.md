@@ -23,3 +23,7 @@ Model (periode uji yang sama):
 
 Kesalahan terbesar terjadi pada Januari dan Maret 2025, saat inflasi digerakkan
 perubahan tarif listrik (administered prices) yang tidak tercakup data harga pangan.
+
+Uji ketahanan: Ridge lebih baik dari baseline di keenam skenario. Harga pangan saja
+sudah memberi perbaikan ~21%; hari raya, wisman, dan inflasi bulan lalu tidak menambah
+akurasi. Keunggulan turun ke ~6% bila masa COVID dibuang dari data latih.
