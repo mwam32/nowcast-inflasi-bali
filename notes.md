@@ -240,4 +240,18 @@ Angka mtm disambung dari tiga tahun dasar (2012, 2018, 2022 = 100).
 ## Validasi
 Data inflasi Denpasar (107 bulan) disalin manual dari tabel BPS, lalu divalidasi
 silang dengan BPS WebAPI (var 314 dan 402): 0 selisih.
+
+## Daftar Pustaka
+https://www.bps.go.id/id/pressrelease/2026/12/01/170382/perkembangan-indeks-harga-konsumen.html
+
+https://www.nusabali.com/berita/222212/bi-waspadai-tekanan-inflasi-bali-harga-energi-dan-pangan-penyebab-kenaikan-ke-299-persen
+
+https://bali.bps.go.id/id/pressrelease/2025/02/03/151496/perkembangan-indeks-harga-konsumen-provinsi-bali-januari-2025.html
+
+https://bali.bps.go.id/id/pressrelease/2025/04/08/151566/perkembangan-indeks-harga-konsumen-provinsi-bali-maret-2025.html
+
+Bisnis Bali. (2026, 2 September). Inflasi Bali Agustus 2026 naik jadi 3,45%, masih dalam sasaran. https://bali.bisnis.com/read/20260902/538/2000725/inflasi-bali-agustus-2026-naik-jadi-345-masih-dalam-sasaran
+
+https://jdih.kemenkeu.go.id/dok/pmk-31-tahun-2024/summary
+
 ---
